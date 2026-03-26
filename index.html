@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="一個有趣的神秘運勢占卜網站，每次占卜都有不同的結果，包含工作、學業、愛情、金錢分析。" />
+  <title>✨ 星語占卜 — 今日運勢</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- 星空背景 -->
+  <canvas id="starfield"></canvas>
+
+  <div class="container">
+    <!-- 頁首 -->
+    <header class="header">
+      <span class="header__icon">🔮</span>
+      <h1 class="header__title">星語占卜</h1>
+      <p class="header__subtitle">點擊水晶球，讓星辰為你揭示今日的命運指引</p>
+    </header>
+
+    <!-- 占卜互動區 -->
+    <section class="divination">
+      <p class="divination__prompt">準備好了嗎？深呼吸，然後按下按鈕 ✨</p>
+
+      <!-- 占卜按鈕 -->
+      <button id="btnDivine" class="btn-divine" type="button">
+        <span class="btn-divine__emoji">🔮</span>
+        開始占卜
+      </button>
+
+      <!-- 占卜中動畫 -->
+      <div id="oracleAnimation" class="oracle-animation">
+        <div class="oracle-ball">🔮</div>
+        <div class="oracle-text">星辰正在排列中⋯⋯</div>
+      </div>
+    </section>
+
+    <!-- 結果區 -->
+    <section id="resultSection" class="result">
+      <div id="resultCard" class="result-card">
+        <!-- JS 動態填入 -->
+      </div>
+      <div style="text-align: center;">
+        <button id="btnRetry" class="btn-retry" type="button">
+          🔄 再占卜一次
+        </button>
+      </div>
+    </section>
+
+    <!-- 頁尾 -->
+    <footer class="footer">
+      ✨ 星語占卜 — 僅供娛樂，開心就好 ✨
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
